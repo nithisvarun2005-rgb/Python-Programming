@@ -1,0 +1,59 @@
+HOSPITAL BILL SUMMARY
+Patient ID: P101
+Patient Name: Harini
+Doctor: Dr. Raj
+Department: Cardiology
+Visit Type: OutPatient
+Bill Amount: Rs. 500
+-------------------------
+Patient ID: P102
+Patient Name: Priya
+Doctor: Dr. Priya
+Department: Orthopedics
+Visit Type: InPatient
+Bill Amount: Rs. 6000
+-------------------------
+Patient ID: P103
+Patient Name: Raghu
+Doctor: Dr. Kumar
+Department: Emergency
+Visit Type: Emergency
+Bill Amount: Rs. 1500
+-------------------------
+Patient ID: P104
+Patient Name: Divya
+Doctor: Dr. Raj
+Department: Cardiology
+Visit Type: OutPatient
+Bill Amount: Rs. 700
+-------------------------
+Patient ID: P105
+Patient Name: Joshi
+Doctor: Dr. Priya
+Department: Orthopedics
+Visit Type: InPatient
+Bill Amount: Rs. 5000
+-------------------------
+Total Hospital Revenue: Rs. 13700
+
+DEPARTMENT-WISE MONTHLY TOTALS
+
+Department: Cardiology
+January: Rs. 500
+February: Rs. 700
+March: Rs. 0
+
+Department: Orthopedics
+January: Rs. 6000
+February: Rs. 0
+March: Rs. 5000
+
+Department: Emergency
+January: Rs. 0
+February: Rs. 1500
+March: Rs. 0
+
+COMPOSITION EXAMPLE
+Patient: Harini
+Doctor: Dr. Raj
+Patient ID: P101
