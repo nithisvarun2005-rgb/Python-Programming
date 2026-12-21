@@ -1,0 +1,44 @@
+INVOICE TEXT FORMATTER
+
+--- String Building Performance ---
+Method                Time (seconds)      Characters
+----------------------------------------------------
++=                          0.000227          32,000
+join()                      0.000011          32,000
+StringIO                    0.000097          32,000
+All outputs identical: True
+
+--- Sample Invoice ---
+                 SAMPLE INVOICE
+============================================================
+Invoice No : INV-1001
+Customer   : Asha Kumar
+------------------------------------------------------------
+ITEM                             QTY    UNIT PRICE      AMOUNT
+------------------------------------------------------------
+Wireless Mouse                     2        749.50    1,499.00
+Mechanical Keyboard                1      2,499.00    2,499.00
+USB-C Cable                        3        299.00      897.00
+------------------------------------------------------------
+                                          Subtotal  ₹  4,895.00
+                                         Tax (18%)  ₹    881.10
+                                             TOTAL  ₹  5,776.10
+============================================================
+
+--- String and Representation Methods ---
+str(invoice): Invoice INV-1001 for Asha Kumar
+repr(invoice): Invoice(invoice_number='INV-1001', customer_name='Asha Kumar', lines=[InvoiceLine(description='Wireless Mouse', quantity=2, unit_price=749.5), InvoiceLine(description='Mechanical Keyboard', quantity=1, unit_price=2499.0), InvoiceLine(description='USB-C Cable', quantity=3, unit_price=299.0)])
+str(invoice line): Wireless Mouse x 2
+repr(invoice line): InvoiceLine(description='Wireless Mouse', quantity=2, unit_price=749.5)
+
+--- Final Tax Constant ---
+TAX_RATE = 18%
+Final indicates that TAX_RATE should not be reassigned.
+Static type checkers such as mypy or Pyright can detect reassignment.
+Python does not enforce Final at runtime.
+
+--- Printable Protocol ---
+Printable protocol: Delivery note: items handed over to the customer.
+Printable protocol: Payment receipt: payment received successfully.
+Both unrelated classes satisfy Printable because they implement __str__.
+
