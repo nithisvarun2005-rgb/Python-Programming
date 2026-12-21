@@ -119,7 +119,6 @@ def first_ten_errors(records):
 
     return list(islice(combined_errors, 10))
 
----
 # 5. GROUP ERRORS BY SERVICE
 # USING DEFAULTDICT(LIST)
 
