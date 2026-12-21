@@ -1,4 +1,3 @@
-C:\Users\nithi\PycharmProjects\pythonProject1\.venv\Scripts\python.exe C:\Users\nithi\PycharmProjects\pythonProject\sales_analysis.py 
 =================================================================
 SALES ANALYTICS AND SQL RECONCILIATION
 =================================================================
@@ -69,4 +68,11 @@ Python results saved to python_results.txt
 
 Sales analytics completed successfully.
 
-Process finished with exit code 0
+Python Records Processed : 24
+SQL Records Processed    : 24
+Rejected Records         : 1
+Python Total Revenue     : 272200.00
+SQL Total Revenue        : 272200.00
+
+Reconciliation Status   : MATCHED
+
