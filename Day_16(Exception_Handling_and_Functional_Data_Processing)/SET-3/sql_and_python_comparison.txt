@@ -1,0 +1,57 @@
+
+DAY 16 - SALES ANALYTICS RECONCILIATION
+=======================================
+
+Dataset:
+Total CSV records: 25
+Valid records: 24
+Rejected records: 1
+
+COMPARISON RESULTS
+------------------
+
+Metric                  Python          SQL Server
+---------------------------------------------------
+Total valid orders      24              24
+Total revenue           272200.00       272200.00
+Clothing revenue        24600.00        24600.00
+Electronics revenue     144600.00       144600.00
+Furniture revenue       103000.00       103000.00
+High-value orders       7               7
+Low-value orders        17              17
+Average basket value    11341.67        11341.67
+
+TOP 5 CUSTOMERS
+---------------
+
+Customer       Python Revenue       SQL Revenue
+Asha           85900.00             85900.00
+Kiran          51600.00             51600.00
+Arun           49800.00             49800.00
+Meena          35000.00             35000.00
+Diya           29000.00             29000.00
+
+RECONCILIATION STATUS
+---------------------
+
+Python and SQL Server results match for the
+same valid input records and calculation rules.
+
+DATA QUALITY ISSUE
+------------------
+
+Order ID: 121
+Issue: Missing price
+Action: Rejected from the Python analytics pipeline
+Reason: Revenue cannot be calculated without a valid price.
+
+The remaining 24 valid records were processed successfully.
+
+CONCLUSION
+----------
+
+The Python analytics results match the SQL Server
+aggregations when both systems use the same dataset,
+filters, grouping rules and revenue calculation.
+
+No unexplained differences were identified.
