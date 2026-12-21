@@ -1,6 +1,5 @@
 from util.db_connection import DBConnectionManager
 
-
 class OrderDAO:
 
     # 1. CREATE ORDER
@@ -13,7 +12,6 @@ class OrderDAO:
 
             cursor = connection.cursor()
 
-            # Lock product row while checking stock
             cursor.execute(
                 """
                 SELECT price, stock
@@ -33,7 +31,6 @@ class OrderDAO:
             if stock < quantity:
                 raise ValueError("Insufficient stock.")
 
-            # Reduce stock
             cursor.execute(
                 """
                 UPDATE Products
@@ -44,7 +41,6 @@ class OrderDAO:
                 product_id
             )
 
-            # Insert order
             cursor.execute(
                 """
                 INSERT INTO Orders
@@ -148,3 +144,79 @@ class OrderDAO:
 
             if result:
                 print(result[0])
+
+    # 7. SQL INJECTION DEMONSTRATION
+    def sql_injection_demo(self, order_id):
+
+        with DBConnectionManager() as connection:
+
+            cursor = connection.cursor()
+
+            query = f"""
+                SELECT *
+                FROM Orders
+                WHERE order_id = {order_id}
+            """
+
+            print("Unsafe Query:")
+            print(query)
+
+            cursor.execute(query)
+
+            return cursor.fetchall()
+
+    # 8. PREVENT SQL INJECTION
+    def parameterized_query_demo(self, order_id):
+
+        with DBConnectionManager() as connection:
+
+            cursor = connection.cursor()
+
+            query = """
+                SELECT *
+                FROM Orders
+                WHERE order_id = ?
+            """
+
+            cursor.execute(query, order_id)
+
+            return cursor.fetchall()
+
+    # 9. FETCH ONE RECORD FROM VIEW
+    def get_order_summary_one(self):
+
+        with DBConnectionManager() as connection:
+
+            cursor = connection.cursor()
+
+            cursor.execute(
+                "SELECT * FROM vw_OrderSummary"
+            )
+
+            return cursor.fetchone()
+
+    # 10. FETCH MULTIPLE RECORDS FROM VIEW
+    def get_order_summary_many(self, count):
+
+        with DBConnectionManager() as connection:
+
+            cursor = connection.cursor()
+
+            cursor.execute(
+                "SELECT * FROM vw_OrderSummary"
+            )
+
+            return cursor.fetchmany(count)
+
+    # 11. FETCH ALL RECORDS FROM VIEW
+    def get_order_summary_all(self):
+
+        with DBConnectionManager() as connection:
+
+            cursor = connection.cursor()
+
+            cursor.execute(
+                "SELECT * FROM vw_OrderSummary"
+            )
+
+            return cursor.fetchall()
