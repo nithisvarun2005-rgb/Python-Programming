@@ -1,0 +1,128 @@
+=================================================================
+ORDER VALIDATION RULES
+=================================================================
+
+--- 1. Original Orders ---
+Order(order_id=101, customer='Asha', amount=2500, pincode='600001', stock_available=10, coupon_expiry=datetime.date(2026, 12, 31), payment_mode='UPI')
+Order(order_id=102, customer='Ravi', amount=1500, pincode='560001', stock_available=5, coupon_expiry=datetime.date(2026, 12, 26), payment_mode='CARD')
+Order(order_id=103, customer='Meena', amount=3000, pincode='682001', stock_available=8, coupon_expiry=datetime.date(2026, 12, 19), payment_mode='COD')
+Order(order_id=104, customer='Kiran', amount=-500, pincode='600002', stock_available=4, coupon_expiry=datetime.date(2026, 12, 26), payment_mode='UPI')
+Order(order_id=105, customer='Diya', amount=4500, pincode='12345', stock_available=6, coupon_expiry=datetime.date(2026, 12, 26), payment_mode='CARD')
+Order(order_id=106, customer='Arun', amount=1200, pincode='600003', stock_available=0, coupon_expiry=datetime.date(2026, 12, 26), payment_mode='COD')
+Order(order_id=107, customer='Nila', amount=5000, pincode='560002', stock_available=10, coupon_expiry=datetime.date(2026, 12, 24), payment_mode='CASH')
+Order(order_id=108, customer='Vijay', amount=2200, pincode='682002', stock_available=3, coupon_expiry=datetime.date(2026, 12, 28), payment_mode='NETBANKING')
+Order(order_id=109, customer='Priya', amount=1800, pincode='600004', stock_available=5, coupon_expiry=datetime.date(2026, 12, 23), payment_mode='UPI')
+Order(order_id=110, customer='Surya', amount=3500, pincode='560003', stock_available=7, coupon_expiry=datetime.date(2026, 12, 20), payment_mode='CARD')
+
+--- 2. Individual Validation Rules ---
+
+Order 101:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 102:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 103:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: FAIL
+Payment: PASS
+
+Order 104:
+Amount: FAIL
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 105:
+Amount: PASS
+Pincode: FAIL
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 106:
+Amount: PASS
+Pincode: PASS
+Stock: FAIL
+Coupon: PASS
+Payment: PASS
+
+Order 107:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: FAIL
+
+Order 108:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 109:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: PASS
+Payment: PASS
+
+Order 110:
+Amount: PASS
+Pincode: PASS
+Stock: PASS
+Coupon: FAIL
+Payment: PASS
+
+--- 3. Combined Validation ---
+Total orders: 10
+Valid orders: 4
+Invalid orders: 6
+
+Valid order details:
+Order(order_id=101, customer='Asha', amount=2500, pincode='600001', stock_available=10, coupon_expiry=datetime.date(2026, 12, 31), payment_mode='UPI')
+Order(order_id=102, customer='Ravi', amount=1500, pincode='560001', stock_available=5, coupon_expiry=datetime.date(2026, 12, 26), payment_mode='CARD')
+Order(order_id=108, customer='Vijay', amount=2200, pincode='682002', stock_available=3, coupon_expiry=datetime.date(2026, 12, 28), payment_mode='NETBANKING')
+Order(order_id=109, customer='Priya', amount=1800, pincode='600004', stock_available=5, coupon_expiry=datetime.date(2026, 12, 23), payment_mode='UPI')
+
+--- OR Rule Demonstration ---
+Order 101: True
+Order 102: True
+Order 103: True
+
+--- Negate Rule Demonstration ---
+Order 101 has invalid amount: False
+Order 102 has invalid amount: False
+Order 103 has invalid amount: False
+
+--- 4. Total Payable Using map() ---
+Order 101: ₹2655.00
+Order 102: ₹1593.00
+Order 108: ₹2336.40
+Order 109: ₹1911.60
+
+Total payable: ₹8496.00
+Highest order value: Order 101 - ₹2500.00
+
+--- 5. State Tax Calculators Using partial() ---
+Tamil Nadu: Tax on ₹10000.00 = ₹1800.00
+Karnataka: Tax on ₹10000.00 = ₹1200.00
+Kerala: Tax on ₹10000.00 = ₹1500.00
+
+--- 6. None Handling ---
+Order found: Order(order_id=103, customer='Meena', amount=3000, pincode='682001', stock_available=8, coupon_expiry=datetime.date(2026, 12, 19), payment_mode='COD')
+Order 999 not found.
+
+Assignment completed successfully.
