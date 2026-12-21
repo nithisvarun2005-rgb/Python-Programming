@@ -1,0 +1,145 @@
+=================================================================
+COURSE WAITLIST MANAGEMENT
+=================================================================
+
+--- 1. Mandatory Prerequisites ---
+Prerequisites: frozenset({'Python Basics', 'Programming Fundamentals'})
+
+--- 2. Original Registrations ---
+Total registrations: 12
+L101 | Asha | Python Advanced | Score: 92 | Registration: 1
+L102 | Ravi | Java Advanced | Score: 85 | Registration: 2
+L103 | Meena | Python Advanced | Score: 88 | Registration: 3
+L104 | Kiran | Java Advanced | Score: 95 | Registration: 4
+L105 | Diya | Python Advanced | Score: 88 | Registration: 5
+L106 | Arun | Data Science | Score: 90 | Registration: 6
+L107 | Nila | Java Advanced | Score: 91 | Registration: 7
+L108 | Vijay | Data Science | Score: 82 | Registration: 8
+L109 | Priya | Python Advanced | Score: 95 | Registration: 9
+L110 | Surya | Data Science | Score: 87 | Registration: 10
+L101 | Asha | Python Advanced | Score: 92 | Registration: 11
+L103 | Meena | Python Advanced | Score: 88 | Registration: 12
+
+--- 3. Duplicate Removal Using Set ---
+Original registrations: 12
+Unique registrations: 10
+Duplicates removed: 2
+L101 | Asha | Python Advanced | Score: 92 | Registration: 1
+L102 | Ravi | Java Advanced | Score: 85 | Registration: 2
+L103 | Meena | Python Advanced | Score: 88 | Registration: 3
+L104 | Kiran | Java Advanced | Score: 95 | Registration: 4
+L105 | Diya | Python Advanced | Score: 88 | Registration: 5
+L106 | Arun | Data Science | Score: 90 | Registration: 6
+L107 | Nila | Java Advanced | Score: 91 | Registration: 7
+L108 | Vijay | Data Science | Score: 82 | Registration: 8
+L109 | Priya | Python Advanced | Score: 95 | Registration: 9
+L110 | Surya | Data Science | Score: 87 | Registration: 10
+
+--- 4. First-Come-First-Served Waitlist ---
+Position 1: Asha - Python Advanced
+Position 2: Ravi - Java Advanced
+Position 3: Meena - Python Advanced
+Position 4: Kiran - Java Advanced
+Position 5: Diya - Python Advanced
+Position 6: Arun - Data Science
+Position 7: Nila - Java Advanced
+Position 8: Vijay - Data Science
+Position 9: Priya - Python Advanced
+Position 10: Surya - Data Science
+
+--- 5. Final Roster Using Key Function ---
+L106 | Arun | Data Science | Score: 90 | Registration: 6
+L110 | Surya | Data Science | Score: 87 | Registration: 10
+L108 | Vijay | Data Science | Score: 82 | Registration: 8
+L104 | Kiran | Java Advanced | Score: 95 | Registration: 4
+L107 | Nila | Java Advanced | Score: 91 | Registration: 7
+L102 | Ravi | Java Advanced | Score: 85 | Registration: 2
+L109 | Priya | Python Advanced | Score: 95 | Registration: 9
+L101 | Asha | Python Advanced | Score: 92 | Registration: 1
+L105 | Diya | Python Advanced | Score: 88 | Registration: 5
+L103 | Meena | Python Advanced | Score: 88 | Registration: 3
+
+--- 6. Final Roster Using Total Ordering ---
+L106 | Arun | Data Science | Score: 90 | Registration: 6
+L110 | Surya | Data Science | Score: 87 | Registration: 10
+L108 | Vijay | Data Science | Score: 82 | Registration: 8
+L104 | Kiran | Java Advanced | Score: 95 | Registration: 4
+L107 | Nila | Java Advanced | Score: 91 | Registration: 7
+L102 | Ravi | Java Advanced | Score: 85 | Registration: 2
+L109 | Priya | Python Advanced | Score: 95 | Registration: 9
+L101 | Asha | Python Advanced | Score: 92 | Registration: 1
+L105 | Diya | Python Advanced | Score: 88 | Registration: 5
+L103 | Meena | Python Advanced | Score: 88 | Registration: 3
+
+Both sorting approaches produce the same order: True
+
+--- 7. Generator-Based Batch Iterator ---
+
+Batch 1:
+L106 | Arun | Data Science | Score: 90 | Registration: 6
+L110 | Surya | Data Science | Score: 87 | Registration: 10
+L108 | Vijay | Data Science | Score: 82 | Registration: 8
+
+Batch 2:
+L104 | Kiran | Java Advanced | Score: 95 | Registration: 4
+L107 | Nila | Java Advanced | Score: 91 | Registration: 7
+L102 | Ravi | Java Advanced | Score: 85 | Registration: 2
+
+Batch 3:
+L109 | Priya | Python Advanced | Score: 95 | Registration: 9
+L101 | Asha | Python Advanced | Score: 92 | Registration: 1
+L105 | Diya | Python Advanced | Score: 88 | Registration: 5
+
+Batch 4:
+L103 | Meena | Python Advanced | Score: 88 | Registration: 3
+
+--- 8. Eligibility Checking ---
+
+Learner: Asha
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Ravi
+Eligible: False
+Missing prerequisites: frozenset({'Python Basics'})
+
+Learner: Meena
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Kiran
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Diya
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Arun
+Eligible: False
+Missing prerequisites: frozenset({'Programming Fundamentals'})
+
+Learner: Nila
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Vijay
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Priya
+Eligible: True
+All mandatory prerequisites completed.
+
+Learner: Surya
+Eligible: True
+All mandatory prerequisites completed.
+
+--- 9. Frozenset and Set Operations ---
+Mandatory courses: frozenset({'Python Basics', 'Programming Fundamentals'})
+Completed courses: {'Python Basics', 'Programming Fundamentals'}
+Missing courses: frozenset()
+Common courses: frozenset({'Python Basics', 'Programming Fundamentals'})
+All completed courses: frozenset({'Python Basics', 'Programming Fundamentals'})
+
+Assignment completed successfully.
