@@ -1,0 +1,83 @@
+============================================================
+RETAIL INVENTORY MANAGER
+============================================================
+
+--- 1. Adding Products ---
+Added: Wireless Mouse
+Added: Keyboard
+Added: USB Cable
+Added: Laptop Stand
+Added: Monitor
+Added: Notebook
+Added: Pen
+Added: Headphones
+Added: Mouse Pad
+Added: Marker
+
+Total products: 10
+
+--- 2. Dictionary Lookup ---
+P101 | Wireless Mouse | Electronics | Stock: 25 | Price: ₹750.00
+
+--- 3. Updating Stock ---
+P102 | Keyboard | Electronics | Stock: 20 | Price: ₹1200.00
+
+--- 4. Removing Product ---
+Removed: P110 | Marker | Stationery | Stock: 6 | Price: ₹45.00
+
+--- 5. Low Stock Products ---
+P103 | USB Cable | Accessories | Stock: 5 | Price: ₹250.00
+P105 | Monitor | Electronics | Stock: 4 | Price: ₹12500.00
+P108 | Headphones | Electronics | Stock: 7 | Price: ₹1800.00
+
+--- 6. Sorting Products ---
+P104 | Laptop Stand | Accessories | Stock: 15 | Price: ₹900.00
+P109 | Mouse Pad | Accessories | Stock: 12 | Price: ₹300.00
+P103 | USB Cable | Accessories | Stock: 5 | Price: ₹250.00
+P101 | Wireless Mouse | Electronics | Stock: 25 | Price: ₹750.00
+P102 | Keyboard | Electronics | Stock: 20 | Price: ₹1200.00
+P108 | Headphones | Electronics | Stock: 7 | Price: ₹1800.00
+P105 | Monitor | Electronics | Stock: 4 | Price: ₹12500.00
+P107 | Pen | Stationery | Stock: 100 | Price: ₹20.00
+P106 | Notebook | Stationery | Stock: 50 | Price: ₹80.00
+
+--- 7. Recent Activity Log ---
+
+Recent Stock Movements:
+Added P103: 5 units
+Added P104: 15 units
+Added P105: 4 units
+Added P106: 50 units
+Added P107: 100 units
+Added P108: 7 units
+Added P109: 12 units
+Added P110: 6 units
+Updated P102: 8 -> 20
+Removed P110
+
+Maximum activity entries: 10
+
+--- 8. Generic Repository: Product ---
+Stored products: 9
+Retrieved: P101 | Wireless Mouse | Electronics | Stock: 25 | Price: ₹750.00
+
+--- 9. Generic Repository: Supplier ---
+S101 - ABC Electronics
+S102 - XYZ Traders
+
+--- 10. Total Ordering ---
+Product A == Product B: False
+Product A < Product B: True
+Product A > Product B: False
+Product A <= Product B: True
+Product A >= Product B: False
+
+--- Integer Caching ---
+first == second: True
+first is second: True
+third == fourth: True
+third is fourth: True
+== compares values, whereas is compares object identity.
+Do not depend on integer identity for program logic; caching is an implementation detail.
+
+Assignment completed successfully.
