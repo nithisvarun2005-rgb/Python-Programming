@@ -1,0 +1,40 @@
+CUSTOMER MASTER DE-DUPLICATION
+
+--- Duplicate Removal ---
+Records received: 4
+Unique customers: 3
+Asha Kumar <asha@example.com> | Phone: ********3210
+Meena Rao <meena@example.com> | Phone: ******6655
+Ravi Das <ravi@example.com> | Phone: ******6789
+
+Equal objects have equal hashes: True
+Customer repr: Customer(name='Asha Kumar', email='asha@example.com', phone='+91 98765 43210')
+
+--- Frozen Dataclass vs NamedTuple ---
+Frozen dataclass: CustomerValue(name='Asha Kumar', email='asha@example.com', phone='9876543210')
+NamedTuple: CustomerTuple(name='Asha Kumar', email='asha@example.com', phone='9876543210')
+Dataclass fields: dict_keys(['name', 'email', 'phone'])
+NamedTuple fields: ('name', 'email', 'phone')
+Memory usage:
+Dataclass: 48
+NamedTuple: 64
+Dataclass modification blocked: FrozenInstanceError
+NamedTuple modification blocked: AttributeError
+
+--- String Cleaning and Interning ---
+Original name: '   aSHA   kumAR  '
+Cleaned name: Asha Kumar
+Original unchanged: True
+Before intern: True
+After intern: True
+
+--- Protocol Demonstration ---
+EMAIL to asha@example.com: Your account was updated.
+Satisfies Notifier: True
+SMS to asha@example.com: Your account was updated.
+Satisfies Notifier: True
+
+--- Class Method and Static Method ---
+Kiran Shah <kiran@example.com> | Phone: ******2345
+Valid email: True
+Invalid email: False
