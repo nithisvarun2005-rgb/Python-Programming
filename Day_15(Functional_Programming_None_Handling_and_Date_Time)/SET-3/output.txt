@@ -1,0 +1,106 @@
+=================================================================
+INVOICE DUE-DATE AND TIME-ZONE CALCULATOR
+=================================================================
+
+--- 1. Invoice Due-Date Calculation ---
+Reference date: 2026-10-14
+
+ Invoice 101 | Asha | Amount: ₹25000.00
+Invoice date: 2026-08-01
+Due date: 2026-08-31
+Overdue days: 44
+
+ Invoice 102 | Ravi | Amount: ₹15000.00
+Invoice date: 2026-09-01
+Due date: 2026-10-01
+Overdue days: 13
+
+ Invoice 103 | Meena | Amount: ₹30000.00
+Invoice date: 2026-09-14
+Due date: 2026-10-14
+Overdue days: 0
+
+ Invoice 104 | Kiran | Amount: ₹12000.00
+Invoice date: 2026-10-01
+Due date: 2026-10-31
+Overdue days: 0
+
+ Invoice 105 | Diya | Amount: ₹45000.00
+Invoice date: 2026-09-10
+Due date: 2026-10-10
+Overdue days: 4
+
+ Invoice 106 | Arun | Amount: ₹18000.00
+Invoice date: 2026-10-14
+Due date: 2026-11-13
+Overdue days: 0
+
+ Invoice 107 | Nila | Amount: ₹22000.00
+Invoice date: 2026-10-15
+Due date: 2026-11-14
+Overdue days: 0
+
+--- 2. Overdue Invoice Sorting ---
+INVOICE     CUSTOMER       OVERDUE DAYS         AMOUNT
+------------------------------------------------------
+101         Asha                     44      25,000.00
+102         Ravi                     13      15,000.00
+105         Diya                      4      45,000.00
+
+--- 3. Optional Invoice Lookup ---
+Invoice found: Invoice 101 | Asha | Amount: ₹25000.00
+Due date: 2026-08-31
+Invoice 999 not found.
+
+--- 4. Next Working Day Calculation ---
+Start: 2026-10-14 (Wednesday) -> Next working day: 2026-10-19 (Monday)
+Start: 2026-10-15 (Thursday) -> Next working day: 2026-10-19 (Monday)
+Start: 2026-10-16 (Friday) -> Next working day: 2026-10-19 (Monday)
+Start: 2026-10-17 (Saturday) -> Next working day: 2026-10-19 (Monday)
+Start: 2026-10-18 (Sunday) -> Next working day: 2026-10-19 (Monday)
+Start: 2026-10-25 (Sunday) -> Next working day: 2026-10-27 (Tuesday)
+
+--- 5. Due-Date Boundary Cases ---
+Invoice 201 | Due: 2026-10-14 | Overdue: 0 days
+Invoice 202 | Due: 2026-10-13 | Overdue: 1 days
+Invoice 203 | Due: 2026-10-15 | Overdue: 0 days
+
+--- 1. Time-Zone Conversion ---
+Original UTC: 2026-10-14 12:30:00+00:00
+Asia/Kolkata: 2026-10-14 18:00:00+05:30
+America/New_York: 2026-10-14 08:30:00-04:00
+
+--- 2. Additional Time-Zone Cases ---
+
+Case 1
+UTC: 2026-01-14 12:00:00+00:00
+Kolkata: 2026-01-14 17:30:00+05:30
+New York: 2026-01-14 07:00:00-05:00
+
+Case 2
+UTC: 2026-07-14 12:00:00+00:00
+Kolkata: 2026-07-14 17:30:00+05:30
+New York: 2026-07-14 08:00:00-04:00
+
+Case 3
+UTC: 2026-10-14 18:30:00+00:00
+Kolkata: 2026-10-15 00:00:00+05:30
+New York: 2026-10-14 14:30:00-04:00
+
+Case 4
+UTC: 2026-03-08 06:30:00+00:00
+Kolkata: 2026-03-08 12:00:00+05:30
+New York: 2026-03-08 01:30:00-05:00
+
+Case 5
+UTC: 2026-11-01 05:30:00+00:00
+Kolkata: 2026-11-01 11:00:00+05:30
+New York: 2026-11-01 01:30:00-04:00
+
+--- 6. Aware Datetime Validation ---
+Naive datetime rejected: Timestamp must be timezone-aware.
+Aware UTC datetime: 2026-12-21 09:10:16.692663+00:00
+
+Assignment completed successfully.
+
+Process finished with exit code 0
