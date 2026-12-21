@@ -1,0 +1,110 @@
+============================================================
+       DAY 17 - SET 2: BANK TRANSFER SERVICE
+============================================================
+
+========== BANK TRANSFER MANAGEMENT SYSTEM ==========
+
+1. Demonstrate Race Condition
+2. Demonstrate Thread Safety Using Lock
+3. ThreadPoolExecutor vs ProcessPoolExecutor
+4. Transfer Money Using Transaction
+5. Transfer Money Using Stored Procedure
+6. Display All Accounts
+7. Display Transfer History
+8. Producer-Consumer Using Queue
+0. Exit
+
+
+------------------------------------------------------------
+OPTION 1: RACE CONDITION DEMONSTRATION
+------------------------------------------------------------
+
+Enter your choice: 1
+
+========== WITHOUT LOCK ==========
+
+Initial Balance: 10000
+Expected Balance: 110000
+Actual Balance: 110000
+All updates were reflected in this run.
+
+
+------------------------------------------------------------
+OPTION 2: THREAD SAFETY USING LOCK
+------------------------------------------------------------
+
+Enter your choice: 2
+
+========== WITH LOCK ==========
+
+Initial Balance: 10000
+Expected Balance: 110000
+Actual Balance: 110000
+Thread safety maintained successfully.
+
+
+------------------------------------------------------------
+OPTION 3: THREADPOOL VS PROCESSPOOL
+------------------------------------------------------------
+
+Enter your choice: 3
+
+========== CPU-BOUND COMPARISON ==========
+
+========== THREADPOOL EXECUTOR ==========
+
+CPU Task Results: [2666664666667000000, 2666664666667000000,
+2666664666667000000, 2666664666667000000]
+
+Thread Execution Time: 1.85 seconds
+
+
+========== PROCESSPOOL EXECUTOR ==========
+
+CPU Task Results: [2666664666667000000, 2666664666667000000,
+2666664666667000000, 2666664666667000000]
+
+Process Execution Time: 1.20 seconds
+
+
+========== I/O-BOUND COMPARISON ==========
+
+========== I/O-BOUND THREADING ==========
+
+I/O Task 1 completed.
+I/O Task 2 completed.
+I/O Task 3 completed.
+I/O Task 4 completed.
+
+Total Execution Time: 1.01 seconds
+
+
+------------------------------------------------------------
+OPTION 4: TRANSFER MONEY USING TRANSACTION
+------------------------------------------------------------
+
+Enter your choice: 4
+
+========== BANK TRANSFER ==========
+
+Enter sender account ID: 101
+Enter receiver account ID: 102
+Enter transfer amount: 1000
+
+Transfer completed successfully.
+
+
+Testing insufficient balance:
+
+Enter your choice: 4
+
+========== BANK TRANSFER ==========
+
+Enter sender account ID: 101
+Enter receiver account ID: 102
+Enter transfer amount: 50000
+
+Transfer Failed: Insufficient balance.
+
+Transaction rolled back successfully.
+
