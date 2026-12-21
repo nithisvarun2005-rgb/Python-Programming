@@ -1,0 +1,45 @@
+ATTENDANCE REPORT GENERATOR
+
+--- Learner Equality and Hashing ---
+Learner dictionary: {Learner(learner_id='L101', name='Asha'): 'Batch B', Learner(learner_id='L102', name='Ravi'): 'Batch A'}
+L101 objects are equal: True
+Dictionary size: 2
+
+--- Course Equality and Hashing ---
+Course dictionary: {Course(course_code='PY101', course_name='Python Programming'): 'Intermediate', Course(course_code='SQL201', course_name='Sql Fundamentals'): 'Beginner'}
+PY101 objects are equal: True
+Dictionary size: 2
+
+--- Attendance Line Validation ---
+VALID: AttendanceRecord(learner_id='L101', learner_name='Asha', attendance_date=datetime.date(2024, 3, 1), status='P')
+VALID: AttendanceRecord(learner_id='L102', learner_name='Ravi', attendance_date=datetime.date(2024, 3, 1), status='A')
+VALID: AttendanceRecord(learner_id='L103', learner_name='Meena', attendance_date=datetime.date(2024, 3, 1), status='P')
+MALFORMED: 'bad-line-without-four-fields' -> Expected four fields: learner_id|name|YYYY-MM-DD|P/A
+MALFORMED: 'L10X|Kiran|2024-03-01|P' -> Learner ID must look like L101
+MALFORMED: 'L104|Nila|2024-02-30|P' -> Date must be in YYYY-MM-DD format
+MALFORMED: 'L105|Arun|2024-03-01|X' -> Status must be P (Present) or A (Absent)
+
+--- Attendance Report ---
+                     BATCH ATTENDANCE REPORT                      
+==================================================================
+LEARNER ID   LEARNER NAME            DATE            STATUS
+------------------------------------------------------------------
+L101         Asha                    2024-03-01   Present
+L102         Ravi                    2024-03-01    Absent
+L103         Meena                   2024-03-01   Present
+------------------------------------------------------------------
+Present: 2/3
+Attendance percentage:  66.67%
+==================================================================
+
+--- Frozen AttendanceRecord ---
+Before modification: AttendanceRecord(learner_id='L101', learner_name='Asha', attendance_date=datetime.date(2024, 3, 1), status='P')
+Modification blocked: FrozenInstanceError - cannot assign to field 'status'
+
+--- Static Method ---
+L101 valid? True
+ABC invalid? False
+
+--- Class Method ---
+Created from dictionary: L110 - Diya Sharma
+Representation: Learner(learner_id='L110', name='Diya Sharma')
