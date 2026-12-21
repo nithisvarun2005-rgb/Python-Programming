@@ -1,0 +1,39 @@
+========== ORDER MANAGEMENT SYSTEM ==========
+
+1. Create Order
+2. Get Order By ID
+3. Update Order Status
+4. Delete Order
+5. List All Orders
+6. Place Order Using Stored Procedure
+7. Demonstrate SQL Injection
+8. View - fetchone()
+9. View - fetchmany()
+10. View - fetchall()
+11. Place 20 Orders Concurrently
+0. Exit
+
+
+--------------------------------------------------
+OPTION 1: CREATE ORDER
+--------------------------------------------------
+
+Enter your choice: 1
+
+Enter Product ID: 2
+Enter Quantity: 2
+
+Order created successfully.
+
+
+--------------------------------------------------
+OPTION 2: GET ORDER BY ID
+--------------------------------------------------
+
+Enter your choice: 2
+
+Enter Order ID: 1
+
+Order Details:
+(1, 2, 2, Decimal('1600.00'), 'PLACED', datetime.datetime(2026, 12, 21, 15, 30))
+
