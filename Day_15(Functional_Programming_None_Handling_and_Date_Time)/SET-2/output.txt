@@ -1,0 +1,31 @@
+FEE AND DISCOUNT ENGINE
+
+1) Callable DiscountRule objects:
+   Early bird: 10%
+   Sibling: 5%
+   Scholarship: 20%
+
+2) Discount chaining with reduce (early bird -> sibling -> scholarship):
+   Asha     base=Rs. 20,000.00 final=Rs. 13,680.00
+   Ravi     base=Rs. 20,000.00 final=Rs. 20,000.00
+   Meena    base=Rs. 20,000.00 final=Rs. 18,000.00
+
+3) Procedural loop versus functional refactor:
+   Original loop result: Rs. 13,680.00
+   Refactored reduce result: Rs. 13,680.00
+   Same behaviour: True
+   Eligible early-bird learners (comprehension): ['Asha', 'Meena']
+   Doubled sample fees (map + lambda): [2000, 3000, 4000]
+
+4) Bound methods, constructor references and dispatch table:
+   sorted(..., key=str.casefold): ['asha', 'meena', 'vijay']
+   map(float, fees): [1000.0, 2500.0, 500.0]
+   map(int, values): [2, 4, 6]
+   Dispatch table: {'early': 'Rs. 18,000.00', 'sibling': 'Rs. 19,000.00', 'scholarship': 'Rs. 16,000.00'}
+
+5) Closure late-binding problem and fix:
+   Incorrect lambdas (all use final 15% rate): [15.0, 15.0, 15.0]
+   Fixed lambdas (5%, 10%, 15%): [5.0, 10.0, 15.0]
+
+Assertions: all passed.
+
