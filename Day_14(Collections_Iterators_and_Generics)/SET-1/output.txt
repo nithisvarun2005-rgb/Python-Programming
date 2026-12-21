@@ -1,0 +1,180 @@
+C:\Users\nithi\AppData\Local\Microsoft\WindowsApps\python3.12.exe C:\Users\nithi\Python\Ticket_Queue.py 
+=================================================================
+SUPPORT TICKET QUEUE
+=================================================================
+
+--- 1. Original Tickets ---
+Total tickets: 30
+T101 | Asha | Login failure | Priority: 5
+T102 | Ravi | Payment issue | Priority: 4
+T103 | Meena | Password reset | Priority: 3
+T104 | Kiran | Refund request | Priority: 2
+T105 | Asha | Login failure | Priority: 5
+T106 | Arun | Network issue | Priority: 4
+T107 | Nila | Account locked | Priority: 5
+T108 | Ravi | Slow application | Priority: 2
+T109 | Diya | Invoice error | Priority: 3
+T110 | Vijay | Service request | Priority: 1
+T111 | Meena | Password reset | Priority: 3
+T112 | Arun | Email not working | Priority: 4
+T113 | Kavin | Refund delay | Priority: 3
+T114 | Nila | Account locked | Priority: 5
+T115 | Priya | Profile update | Priority: 1
+T116 | Ravi | Payment issue | Priority: 4
+T117 | Surya | Server down | Priority: 5
+T118 | Divya | Access denied | Priority: 4
+T119 | Manoj | Report error | Priority: 2
+T120 | Asha | Update profile | Priority: 1
+T121 | Kiran | Refund request | Priority: 2
+T122 | Hari | Database issue | Priority: 5
+T123 | Sita | Password reset | Priority: 3
+T124 | Arun | Network issue | Priority: 4
+T125 | Naveen | Payment failed | Priority: 5
+T126 | Priya | Profile update | Priority: 1
+T127 | Ramesh | Security alert | Priority: 5
+T128 | Diya | Invoice error | Priority: 3
+T129 | Vijay | Service request | Priority: 1
+T130 | Surya | Server down | Priority: 5
+
+--- 2. Duplicate Removal ---
+Original tickets: 30
+Unique tickets: 20
+Duplicates removed: 10
+T101 | Asha | Login failure | Priority: 5
+T102 | Ravi | Payment issue | Priority: 4
+T103 | Meena | Password reset | Priority: 3
+T104 | Kiran | Refund request | Priority: 2
+T106 | Arun | Network issue | Priority: 4
+T107 | Nila | Account locked | Priority: 5
+T108 | Ravi | Slow application | Priority: 2
+T109 | Diya | Invoice error | Priority: 3
+T110 | Vijay | Service request | Priority: 1
+T112 | Arun | Email not working | Priority: 4
+T113 | Kavin | Refund delay | Priority: 3
+T115 | Priya | Profile update | Priority: 1
+T117 | Surya | Server down | Priority: 5
+T118 | Divya | Access denied | Priority: 4
+T119 | Manoj | Report error | Priority: 2
+T120 | Asha | Update profile | Priority: 1
+T122 | Hari | Database issue | Priority: 5
+T123 | Sita | Password reset | Priority: 3
+T125 | Naveen | Payment failed | Priority: 5
+T127 | Ramesh | Security alert | Priority: 5
+
+--- 3. Sorting Using Key Function ---
+T101 | Asha | Login failure | Priority: 5
+T107 | Nila | Account locked | Priority: 5
+T117 | Surya | Server down | Priority: 5
+T122 | Hari | Database issue | Priority: 5
+T125 | Naveen | Payment failed | Priority: 5
+T127 | Ramesh | Security alert | Priority: 5
+T102 | Ravi | Payment issue | Priority: 4
+T106 | Arun | Network issue | Priority: 4
+T112 | Arun | Email not working | Priority: 4
+T118 | Divya | Access denied | Priority: 4
+T103 | Meena | Password reset | Priority: 3
+T109 | Diya | Invoice error | Priority: 3
+T113 | Kavin | Refund delay | Priority: 3
+T123 | Sita | Password reset | Priority: 3
+T104 | Kiran | Refund request | Priority: 2
+T108 | Ravi | Slow application | Priority: 2
+T119 | Manoj | Report error | Priority: 2
+T110 | Vijay | Service request | Priority: 1
+T115 | Priya | Profile update | Priority: 1
+T120 | Asha | Update profile | Priority: 1
+
+--- 4. Sorting Using attrgetter ---
+T101 | Asha | Login failure | Priority: 5
+T107 | Nila | Account locked | Priority: 5
+T117 | Surya | Server down | Priority: 5
+T122 | Hari | Database issue | Priority: 5
+T125 | Naveen | Payment failed | Priority: 5
+T127 | Ramesh | Security alert | Priority: 5
+T102 | Ravi | Payment issue | Priority: 4
+T106 | Arun | Network issue | Priority: 4
+T112 | Arun | Email not working | Priority: 4
+T118 | Divya | Access denied | Priority: 4
+T103 | Meena | Password reset | Priority: 3
+T109 | Diya | Invoice error | Priority: 3
+T113 | Kavin | Refund delay | Priority: 3
+T123 | Sita | Password reset | Priority: 3
+T104 | Kiran | Refund request | Priority: 2
+T108 | Ravi | Slow application | Priority: 2
+T119 | Manoj | Report error | Priority: 2
+T110 | Vijay | Service request | Priority: 1
+T115 | Priya | Profile update | Priority: 1
+T120 | Asha | Update profile | Priority: 1
+
+Both sorting methods produce the same result: True
+
+--- 5. Priority Queue Using heapq ---
+Serving tickets in priority order:
+Serving Ticket 101 | Priority: 5 | Created: 2026-10-14 09:00
+Serving Ticket 107 | Priority: 5 | Created: 2026-10-14 09:30
+Serving Ticket 117 | Priority: 5 | Created: 2026-10-14 10:20
+Serving Ticket 122 | Priority: 5 | Created: 2026-10-14 10:45
+Serving Ticket 125 | Priority: 5 | Created: 2026-10-14 11:00
+Serving Ticket 127 | Priority: 5 | Created: 2026-10-14 11:10
+Serving Ticket 102 | Priority: 4 | Created: 2026-10-14 09:05
+Serving Ticket 106 | Priority: 4 | Created: 2026-10-14 09:25
+Serving Ticket 112 | Priority: 4 | Created: 2026-10-14 09:55
+Serving Ticket 118 | Priority: 4 | Created: 2026-10-14 10:25
+Serving Ticket 103 | Priority: 3 | Created: 2026-10-14 09:10
+Serving Ticket 109 | Priority: 3 | Created: 2026-10-14 09:40
+Serving Ticket 113 | Priority: 3 | Created: 2026-10-14 10:00
+Serving Ticket 123 | Priority: 3 | Created: 2026-10-14 10:50
+Serving Ticket 104 | Priority: 2 | Created: 2026-10-14 09:15
+Serving Ticket 108 | Priority: 2 | Created: 2026-10-14 09:35
+Serving Ticket 119 | Priority: 2 | Created: 2026-10-14 10:30
+Serving Ticket 110 | Priority: 1 | Created: 2026-10-14 09:45
+Serving Ticket 115 | Priority: 1 | Created: 2026-10-14 10:10
+Serving Ticket 120 | Priority: 1 | Created: 2026-10-14 10:35
+
+--- 6. Collection Statistics ---
+
+--- Tickets Per Category ---
+Technical: 9
+Billing: 5
+Security: 3
+General: 3
+
+--- Tickets Per User ---
+Arun: 2
+Asha: 2
+Divya: 1
+Diya: 1
+Hari: 1
+Kavin: 1
+Kiran: 1
+Manoj: 1
+Meena: 1
+Naveen: 1
+Nila: 1
+Priya: 1
+Ramesh: 1
+Ravi: 2
+Sita: 1
+Surya: 1
+Vijay: 1
+
+--- 7. Custom Iterator ---
+Unresolved tickets:
+T101 | Asha | Login failure | Priority: 5
+T103 | Meena | Password reset | Priority: 3
+T104 | Kiran | Refund request | Priority: 2
+T106 | Arun | Network issue | Priority: 4
+T107 | Nila | Account locked | Priority: 5
+T109 | Diya | Invoice error | Priority: 3
+T110 | Vijay | Service request | Priority: 1
+T112 | Arun | Email not working | Priority: 4
+T113 | Kavin | Refund delay | Priority: 3
+T115 | Priya | Profile update | Priority: 1
+T118 | Divya | Access denied | Priority: 4
+T119 | Manoj | Report error | Priority: 2
+T122 | Hari | Database issue | Priority: 5
+T125 | Naveen | Payment failed | Priority: 5
+T127 | Ramesh | Security alert | Priority: 5
+
+Assignment completed successfully.
+
+Process finished with exit code 0
