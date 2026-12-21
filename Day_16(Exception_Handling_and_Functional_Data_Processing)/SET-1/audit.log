@@ -1,0 +1,22 @@
+--- Payment Processing Started ---
+Row 2: P001 accepted
+Row 3: P002 accepted
+Row 4: Amount must be positive: 0.0
+Row 5: P004 accepted
+Row 6: Amount must be positive: -500.0
+Row 7: Payment status is not SUCCESS
+Row 8: P007 accepted
+Row 9: Invalid amount: abc
+Row 10: P009 accepted
+Row 11: P010 accepted
+Row 12: P011 accepted
+Row 13: P012 accepted
+Row 14: P013 accepted
+Row 15: Invalid amount: 
+Row 16: P015 accepted
+Row 17: P016 accepted
+Row 18: P017 accepted
+Row 19: P018 accepted
+Row 20: P019 accepted
+Row 21: P020 accepted
+Payment Processing Completed
