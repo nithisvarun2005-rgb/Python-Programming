@@ -1,0 +1,54 @@
+========== LEARNER FEEDBACK MANAGEMENT ==========
+
+1. Display All Learners
+2. Add Learner
+3. Display Learner Progress
+4. Update Course Progress
+5. Add Feedback
+6. Display All Feedback
+7. Update Feedback
+8. Delete Feedback
+9. Filter Feedback by Rating
+10. Display Feedback Projection
+11. Display Activity Logs
+12. Display Combined SQL and MongoDB Data
+13. Concurrent Processing of 50 Learners
+0. Exit
+
+Enter your choice: 1
+
+========== LEARNER DETAILS ==========
+(1, 'Arun', 'arun@gmail.com')
+(2, 'Bala', 'bala@gmail.com')
+(3, 'Charan', 'charan@gmail.com')
+(4, 'Deepa', 'deepa@gmail.com')
+(5, 'Ezhil', 'ezhil@gmail.com')
+
+
+Enter your choice: 3
+Enter learner ID: 1
+
+========== LEARNER PROGRESS ==========
+(1, 'Arun', 'arun@gmail.com', 1, 'Python', Decimal('85.00'), datetime.date(2026, 12, 21))
+
+
+Enter your choice: 5
+Enter feedback ID: 101
+Enter learner ID: 1
+Enter course name: Python
+Enter rating (1-5): 5
+Enter comments: Excellent course
+
+Feedback added successfully.
+Activity logged successfully.
+
+
+Enter your choice: 5
+Enter feedback ID: 102
+Enter learner ID: 2
+Enter course name: Java
+Enter rating (1-5): 4
+Enter comments: Good learning experience
+
+Feedback added successfully.
+Activity logged successfully.
