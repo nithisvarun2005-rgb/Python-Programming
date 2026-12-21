@@ -1,0 +1,62 @@
+=================================================================
+SERVER LOG ANALYTICS
+=================================================================
+
+--- 1. LOG PROCESSING SUMMARY ---
+Total valid records: 19
+Malformed records: 1
+Line 16 : Incorrect number of fields
+
+--- 2. ERROR COUNT PER HOUR ---
+2026-12-21 09:00 -> 2 errors
+2026-12-21 10:00 -> 2 errors
+2026-12-21 11:00 -> 2 errors
+2026-12-21 12:00 -> 2 errors
+2026-12-21 13:00 -> 2 errors
+2026-12-21 14:00 -> 1 errors
+
+--- 3. FIRST 10 ERRORS ---
+2026-12-21 09:05:30 | PaymentService | Payment gateway timeout
+2026-12-21 09:10:15 | OrderService | Order creation failed
+2026-12-21 10:00:10 | PaymentService | Payment declined
+2026-12-21 10:20:30 | AuthService | Invalid authentication token
+2026-12-21 11:05:15 | InventoryService | Inventory database unavailable
+2026-12-21 11:15:20 | PaymentService | Transaction processing failed
+2026-12-21 12:00:10 | OrderService | Order database timeout
+2026-12-21 12:20:30 | AuthService | Session expired
+2026-12-21 13:05:10 | PaymentService | Payment service unavailable
+2026-12-21 13:25:30 | InventoryService | Stock update failed
+
+--- 4. ERRORS GROUPED BY SERVICE ---
+PaymentService -> 4 errors
+OrderService -> 2 errors
+AuthService -> 3 errors
+InventoryService -> 2 errors
+
+--- 5. AVERAGE RESPONSE TIME PER SERVICE ---
+InventoryService -> 375.0 ms
+AuthService -> 148.33 ms
+PaymentService -> 500.0 ms
+OrderService -> 302.5 ms
+
+--- 6. MAXIMUM RESPONSE TIME ---
+Maximum using reduce(): 800
+Maximum using max(): 800
+
+--- 7. PERFORMANCE COMPARISON ---
+
+--- 100,000 RECORD PERFORMANCE COMPARISON ---
+Records processed: 100000
+
+Comprehension Approach:
+Execution time: 0.7621 seconds
+Peak memory: 2814.16 KB
+
+Explicit Loop Approach:
+Execution time: 1.0802 seconds
+Peak memory: 2814.16 KB
+
+Results are equal: True
+
+Server log analytics completed successfully.
+
